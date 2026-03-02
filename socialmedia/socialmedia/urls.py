@@ -23,6 +23,7 @@ router=DefaultRouter()
 
 router.register('signup',SignupViewSet,basename='signup')
 router.register('post',PostViewSet,basename='post')
+router.register('feedback',FeeedBackViewSet,basename='feedback')
 
 urlpatterns = [
     path('admin/', admin.site.urls),
